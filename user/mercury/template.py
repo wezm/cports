@@ -1,5 +1,5 @@
 pkgname = "mercury"
-pkgver = "2026.10.06"
+pkgver = "2026.11.28"
 pkgrel = 0
 build_style = "gnu_configure"
 configure_args = [
@@ -8,15 +8,14 @@ configure_args = [
     # "--enable-libgrades=asm_fast.gc,asm_fast.gc.debug.stseg,hlc.gc,hlc.gc.memprof,hlc.gc.prof,hlc.par.gc,asm_fast.gc.profdeep.stseg",
     "--enable-libgrades=none.gc,none.gc.debug,none.gc.debug.stseg,hlc.gc,hlc.gc.memprof,hlc.gc.prof,hlc.par.gc",
 ]
+configure_gen = []
 make_dir = "."
 hostmakedepends = ["gmake", "pkgconf", "flex", "bison", "perl"]
-depends = ["gmake", "perl", "clang"]
+depends = ["gmake", "perl", "llvm-clang"]
 pkgdesc = "Mercury compiler"
 license = "GPL-2.0-only"
 url = "http://www.mercurylang.org"
 source = f"https://github.com/Mercury-Language/mercury-srcdist/archive/rotd-{pkgver.replace('.', '-')}.tar.gz"
-sha256 = "1a025c7b40a9200a56630f278e83e432e8d0b94d232b70022002fac6fa6afdfc"
+sha256 = "47b837d36d8c2f411a24e78c03feaa62794901455670bfbf0def5d3c80eb7a84"
 # no check target
 options = ["!check", "!lto", "!splitstatic"]
-
-configure_gen = []
