@@ -1,5 +1,5 @@
 pkgname = "cosmic-greeter"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 build_style = "cargo"
 prepare_after_patch = True
@@ -32,7 +32,7 @@ pkgdesc = "COSMIC greeter for greetd"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-greeter"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "f31c5bac8e50ed5df75cb7d07fb8167e7835dc22b3438a48c8c1f27e7de36e48"
+sha256 = "516c69bac82cbd5747cf8676624313d83358e205d8099085216f7add7ab2d785"
 # no tests
 options = ["!check", "etcfiles"]
 

@@ -1,5 +1,5 @@
 pkgname = "cosmic-icon-theme"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 hostmakedepends = ["just"]
 depends = ["pop-icon-theme"]
@@ -7,7 +7,7 @@ pkgdesc = "COSMIC icon theme"
 license = "CC-BY-SA-4.0"
 url = "https://github.com/pop-os/cosmic-icons"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "1cbe6ca6ad3743a26b84ab17d3f7b8e5a885fcbcbb2d071ff0b74bccb5b44a53"
+sha256 = "0017b6eecac789496e59f9a4786f2d332ee1f040ba4a71a9116e4be0879f23c4"
 
 
 def install(self):
