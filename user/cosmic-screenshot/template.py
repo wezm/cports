@@ -1,5 +1,5 @@
 pkgname = "cosmic-screenshot"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 build_style = "cargo"
 hostmakedepends = ["cargo-auditable", "just", "pkgconf"]
@@ -11,7 +11,7 @@ pkgdesc = "COSMIC screenshot utility"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-screenshot"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "0bf658bda69ce67113d58d1ad5d32126218095194cc51f69c27b8d6399962af7"
+sha256 = "096f72fd4c361e778d5e22118485883c84e1fe42af435ced4bfdc25f5ea2b7eb"
 # no tests
 options = ["!check"]
 

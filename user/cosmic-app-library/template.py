@@ -1,5 +1,5 @@
 pkgname = "cosmic-app-library"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 build_style = "cargo"
 hostmakedepends = ["cargo-auditable", "just", "pkgconf"]
@@ -9,7 +9,7 @@ pkgdesc = "COSMIC application launcher"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-app-library"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "9ce3f012af1f885b0a99c589e77803c8d7fb76cba7a7202030cae19f1ac2dd55"
+sha256 = "effa9de263dd882ca02b5748a9ec852f53cf2ea34ae4bc97755b2a1fe85d57fc"
 # no tests
 options = ["!check"]
 

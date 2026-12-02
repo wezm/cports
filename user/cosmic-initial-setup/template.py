@@ -1,5 +1,5 @@
 pkgname = "cosmic-initial-setup"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 build_style = "cargo"
 hostmakedepends = ["cargo-auditable", "just", "pkgconf"]
@@ -15,7 +15,7 @@ pkgdesc = "COSMIC background image service"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-initial-setup"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "4075b2199e634794bea201a12a8732f3dc9355e585191a7fd0be666fe63fe2e5"
+sha256 = "1002f38c8c1f1e552e7fe14b02bac65709b66545c887b33aa8bb998e8c72860d"
 # no tests
 options = ["!check", "etcfiles"]
 

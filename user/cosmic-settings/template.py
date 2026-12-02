@@ -1,5 +1,5 @@
 pkgname = "cosmic-settings"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 build_style = "cargo"
 hostmakedepends = ["cargo-auditable", "just", "pkgconf"]
@@ -11,6 +11,7 @@ makedepends = [
     "rust-std",
     "udev-devel",
     "wayland-devel",
+    "zstd-devel",
 ]
 depends = [
     "accountsservice",
@@ -24,7 +25,7 @@ pkgdesc = "Settings application for the COSMIC desktop"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-settings"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "213459e770dc899da7f9d47557b7d3e4e27e1debb8d7af590995bd0f63da0a5e"
+sha256 = "801712c5394369d91a3386a3ff9473c5c96f5ac5a6a9eefaa79ac39fa11a9d65"
 # no tests
 options = ["!check"]
 
