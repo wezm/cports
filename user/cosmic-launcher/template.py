@@ -1,5 +1,5 @@
 pkgname = "cosmic-launcher"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 build_style = "cargo"
 hostmakedepends = ["cargo-auditable", "just", "pkgconf", "intltool"]
@@ -12,7 +12,7 @@ pkgdesc = "COSMIC front-end for pop-launcher"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-launcher"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "82a510d7d472c68cdd1137363704c1f6a91b37de4f48e5a1f844242de79f941d"
+sha256 = "11f437c5c30181efa6289e9acbfad344fbd844d3803a6ec8bc13a42f7e32e74f"
 # no tests
 options = ["!check"]
 

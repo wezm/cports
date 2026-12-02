@@ -1,5 +1,5 @@
 pkgname = "cosmic-session"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 build_style = "cargo"
 make_build_args = ["--no-default-features", "--features", "autostart,logind"]
@@ -39,7 +39,7 @@ pkgdesc = "Session manager for the COSMIC desktop environment"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-session"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "0c3d3e1f0ef534a063621932cdcc15c8af258df5c12ce6023615dc33222ebca5"
+sha256 = "b193591595716052a77c8b3620c31bc447725394ce4a78ebcd43ca630a51006e"
 # no tests
 options = ["!check"]
 

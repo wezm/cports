@@ -1,5 +1,5 @@
 pkgname = "cosmic-idle"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 build_style = "cargo"
 hostmakedepends = ["cargo-auditable"]
@@ -8,7 +8,7 @@ pkgdesc = "COSMIC idle daemon"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-idle"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "683290f2a67a63fd553f654a34756cbfdcc41b2d2141b79850c58c16643dc63a"
+sha256 = "894a3934d37f0041d33756af8fae73f0abad40b9174d40b2af13ead7ab916b64"
 # no tests
 options = ["!check"]
 

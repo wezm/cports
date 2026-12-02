@@ -1,11 +1,11 @@
 pkgname = "cosmic-wallpapers"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 pkgdesc = "Wallpapers for the COSMIC desktop environment"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-wallpapers"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "3bc7580caabef7e42c161180bc1a27095962c377acbde7ec0ee4d8da130e7857"
+sha256 = "3d871f1561ed9e1f2239c770a3aefb1c5399eaf2afcb6a7faf756c2f8cf3ea69"
 
 
 def install(self):

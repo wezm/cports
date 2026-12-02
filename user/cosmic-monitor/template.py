@@ -1,5 +1,5 @@
 pkgname = "cosmic-monitor"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 build_style = "cargo"
 hostmakedepends = ["cargo-auditable", "just", "pkgconf"]
@@ -11,7 +11,7 @@ pkgdesc = "COSMIC system monitor"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-monitor"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "c63aef9814982fd6dd1a0527c83bbe29c015154dee32a1ac9ce8f84290afd52b"
+sha256 = "48341c2b17216b7dbd084cb3b09ad0665f60b65856548a9aff7755834500cd4d"
 # no tests
 options = ["!check"]
 

@@ -1,5 +1,5 @@
 pkgname = "pop-launcher"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 build_style = "cargo"
 make_build_args = ["-p", "pop-launcher-bin"]
@@ -25,7 +25,7 @@ pkgdesc = "Modular IPC-based desktop launcher service"
 license = "MPL-2.0"
 url = "https://github.com/pop-os/launcher"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "5c36c3304c48c047b5b6a1ae645f0ceb44447aec82db862fb93be6184af3fdc7"
+sha256 = "2d3a8d31b374db5661062623bc86d64ea9b09d28aff65f8f4cd71f44dd74c941"
 # no tests
 options = ["!check"]
 
