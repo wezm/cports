@@ -1,5 +1,5 @@
 pkgname = "cosmic-settings-daemon"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 build_style = "cargo"
 hostmakedepends = ["cargo-auditable", "pkgconf"]
@@ -31,7 +31,7 @@ pkgdesc = "COSMIC settings daemon"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-settings-daemon"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "1cc494c028a59a0356547c834421495da326622f837221726c15fceb14f3f9f0"
+sha256 = "78307226db5e1c99e638cc2be104380ecfc6c27cf1fdaf325f92f3ea8e65dce7"
 # no tests
 options = ["!check"]
 

@@ -1,5 +1,5 @@
 pkgname = "cosmic-comp"
-pkgver = "1.11.0"
+pkgver = "1.12.0"
 pkgrel = 0
 build_style = "cargo"
 make_build_args = ["--no-default-features", "--features", "logind"]
@@ -24,7 +24,7 @@ pkgdesc = "COSMIC compositor"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-comp"
 source = f"{url}/archive/refs/tags/epoch-{pkgver}.tar.gz"
-sha256 = "c07778440f25e909358a37f293ddf403a28a153b02eedb30b61b846a7142ba60"
+sha256 = "09a9521fdb3622e68063031ae9738a93db5193f52b238fdf7274090682b5d695"
 # no tests
 options = ["!check"]
 
