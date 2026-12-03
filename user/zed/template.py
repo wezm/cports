@@ -1,5 +1,5 @@
 pkgname = "zed"
-pkgver = "1.30.2"
+pkgver = "1.31.0"
 pkgrel = 0
 # wasmtime
 archs = ["aarch64", "x86_64"]
@@ -37,7 +37,7 @@ pkgdesc = "Graphical text editor"
 license = "GPL-3.0-or-later AND Apache-2.0"
 url = "https://zed.dev"
 source = f"https://github.com/zed-industries/zed/archive/v{pkgver}.tar.gz"
-sha256 = "4278dd5692451d7a6227439cb353edf261803f3a45716f794eec0bf36f3928c4"
+sha256 = "bfd69ae45979f0f0855a83e70e2ab2c6a6c58c7ea465e231b4d2fcd75e291432"
 # workaround code that fails with default gc-sections with lld
 # https://github.com/zed-industries/zed/issues/15902
 tool_flags = {"RUSTFLAGS": ["-Clink-arg=-Wl,-lc,-z,nostart-stop-gc"]}
@@ -84,7 +84,6 @@ def install(self):
         "usr/share/applications",
         name="dev.zed.Zed.desktop",
     )
-    self.install_license("LICENSE-GPL")
 
 
 @split("server")
