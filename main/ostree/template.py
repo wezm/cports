@@ -1,6 +1,6 @@
 pkgname = "ostree"
-pkgver = "2026.7"
-pkgrel = 0
+pkgver = "2026.4"
+pkgrel = 1
 build_style = "gnu_configure"
 configure_args = [
     "--with-builtin-grub2-mkconfig",
@@ -38,7 +38,7 @@ pkgdesc = "Operating system and container binary deployment and upgrades"
 license = "LGPL-2.0-or-later"
 url = "https://ostreedev.github.io/ostree"
 source = f"https://github.com/ostreedev/ostree/releases/download/v{pkgver}/libostree-{pkgver}.tar.xz"
-sha256 = "43e0295e869927edfd41e7cb9cdf5ca8f8515a6f1460af4b381f1f701168494c"
+sha256 = "b26c9016eb03bb4ee52cc00c642d56e00fc79ae7faac6bf4aa317d7451339ef7"
 # failing on their test harness, i will find motivation Soon
 options = ["!check"]
 
