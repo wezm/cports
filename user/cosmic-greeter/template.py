@@ -1,6 +1,6 @@
 pkgname = "cosmic-greeter"
 pkgver = "1.12.0"
-pkgrel = 0
+pkgrel = 1
 build_style = "cargo"
 prepare_after_patch = True
 make_build_args = [
@@ -27,7 +27,7 @@ makedepends = [
     "udev-devel",
     "zstd-devel",
 ]
-depends = ["greetd", "cosmic-comp"]
+depends = ["greetd", "cosmic-comp", "gnome-keyring"]
 pkgdesc = "COSMIC greeter for greetd"
 license = "GPL-3.0-only"
 url = "https://github.com/pop-os/cosmic-greeter"
