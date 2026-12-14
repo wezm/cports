@@ -1,6 +1,6 @@
 pkgname = "espanso"
 pkgver = "2.4.1"
-pkgrel = 1
+pkgrel = 2
 build_style = "cargo"
 make_build_args = [
     "--no-default-features",
