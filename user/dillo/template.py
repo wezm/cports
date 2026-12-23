@@ -1,6 +1,6 @@
 pkgname = "dillo"
 pkgver = "3.3.0"
-pkgrel = 0
+pkgrel = 1
 build_style = "gnu_configure"
 configure_args = [
     "--enable-experimental-fltk",
@@ -24,7 +24,7 @@ makedepends = [
     "libxcursor-devel",
     "libxinerama-devel",
     "libxkbcommon-devel",
-    "openssl3-devel",
+    "openssl4-devel",
 ]
 pkgdesc = "Small graphical web browser"
 license = "GPL-3.0-or-later"
